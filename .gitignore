@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# YouTube Music authentication files (cookies/tokens)
+browser.json
+oauth.json
+headers_auth.json
+
+# Spotipy OAuth token cache
+.cache
+.cache-*
+
+# Python virtual environment and bytecode
+spotify/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
