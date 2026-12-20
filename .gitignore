@@ -12,6 +12,9 @@ headers_auth.json
 .cache
 .cache-*
 
+# Migration logs
+not_found.csv
+
 # Python virtual environment and bytecode
 spotify/
 .venv/
